@@ -1,7 +1,7 @@
 # hand gesture recongnize
 ## 1.1. function description:
 ### 1.1.1 run
-./hand_gesture --model_name=hand_gesture.task
+./hand_gesture
 
 ### 1.1.2 gesture
 fingers number: 1,2,3,4,5
